@@ -2,7 +2,7 @@ The main idea that I try to seek for the development of my work is the implement
 
 Therefore, I have tried to look for devices that can be implemented at a low cost or to which I believe improvements can be added.
 
-### Automated medication dispensing system
+## Automated medication dispensing system
 First of all, an idea that can quite a few improvements is an automated medication dispensing system, which are devices that make the work much easier but from my point of view have a high cost and could be added implementations such as:
 
 - Direct connection through software with the clinical data of the patients to allow the monitoring of the medicines they consume and also that the nurses only have to choose the patient for whom they need to take medicines and that this device gives them the necessary quantities immediately.
@@ -12,6 +12,8 @@ First of all, an idea that can quite a few improvements is an automated medicati
 - In addition, we can try to design a smaller device for individual use at home for the care of the elderly or even for residences, which is able to monitor the medications to be taken and at what times. In this case it would be a device that would connect to an application either via wifi or bluetooth in which the person responsible for that elderly person could see and control the medicines, Ideally, with the health card bring it closer to the device and it schedules the schedules of each medication that that person has prescribed. But the simplest thing would be that the application allows the person in charge to easily schedule schedules and medicines.
 
 It should also be noted that in the case of dispensers for the elderly at home, the monitoring of the quantity of drugs left could also be implemented. It is possible to send a notice to the person responsible or responsible for that person that more medicines need to be purchased, even giving the option of placing the exact order to a pharmacy of your choice or at home.
+
+### Information
 
 Regarding this topic I have mainly looked at the following papers which deal with similar ideas or provide relevant information:
 
