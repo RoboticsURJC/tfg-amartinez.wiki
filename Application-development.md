@@ -1,0 +1,1 @@
+The development of the mobile application will be for Android devices because it is easier to develop than IOS applications.
