@@ -4,6 +4,11 @@ For the development of the design I have used the 3D design application Shapr3D.
 
 First of all, I have designed the part of the device where the touch screen is installed for the user. In order to be able to use the ESP-32's own memory card, I have modified the original design so that it extends out of the device and the card can be manipulated through a slot at the top of the screen. The designed piece would be as follows:
 
+![Screenshot from 2025-02-26 19-54-22](https://github.com/user-attachments/assets/e8b00d21-b458-4bd9-a23a-23dbcf7fed2c)
+
+
+[3D visuals](https://skfb.ly/pu7RN)
+
 The idea behind this design is that it should have, in addition to an accessible slot, an inclination of the screen for ease of use and viewing. The rest of the structure will be added to this piece in the design, which will also be modified and adapted to the user's needs and to the dimensions of the prints available for our printer model. The latter is due to the size limits of the printing beds of the printer I have available for the development of the TFG.
 
 
