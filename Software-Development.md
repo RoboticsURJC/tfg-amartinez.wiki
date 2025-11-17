@@ -25,7 +25,7 @@ On the other hand, as is usual with Arduino boards, certain libraries must be in
 | (Optional) TFT_eWidget | Bodmer          | Latest stable       | Enables advanced widgets and graphics on the TFT display |
 
 ## 2️⃣ Pins configuration
-In the case of the screen pins, they had to be registered in the screen configuration code User_Setup.h (uploaded to this repository) from the TFT_eSPI library. These are the ones that finally worked for my board:
+In the case of the screen pins, they had to be registered in the screen configuration code User_Setup.h from the TFT_eSPI library. These are the ones that finally worked for my board:
 
 ```cpp
 #define TFT_MISO 12
