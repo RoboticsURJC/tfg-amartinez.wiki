@@ -8,7 +8,7 @@ In this wiki you will find the development of my Bachelor's Degree Final Project
 1. **[State Of The Art](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Search-for-possible-subjects-and-information)**
 2. **Hardware Development**
    - [3D Design](https://github.com/RoboticsURJC/tfg-amartinez/wiki/3D-Design)
-   - Electronic Design
+   - [Electronic Design](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Electronic-Design)
 3. **Software Development**
    - [App Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/App-development)
    - [Board Interface Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Software-Development)
