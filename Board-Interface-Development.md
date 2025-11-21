@@ -63,7 +63,27 @@ ts.setRotation(1);
 
 > It is important **not to change these pins** if your screen is already working, as this configuration has been verified.
 
+## Problems with graphics and widgets 🚩
 
+Once I got the screen and touchscreen working, I tried testing a simple one-button code. With the library I was using, `TFT_eWidget`, I had compilation problems and the touchscreen stopped working. So, I decided to switch to implementing the library shown in the best guide I found about the board I'm using: the `LVGL` library. 
+
+### 📚 LVGL Library
+
+This library is designed to create dynamic interfaces with widgets and graphics, which is what I was looking for for this project. At first, I was doing everything with ArduinoIDE, but when I tried to use this library, I had problems because it uses a lot of memory and requires performance that the Arduino platform was not able to support, causing it to crash. Because of this, I had to find an alternative and opted to use Visual Studio Code with the **`PlatformIO`** extension, which is a very comfortable and easy-to-use environment.  
+
+When changing libraries, because LVGL also implements visuals in addition to touch, I had to regenerate all the necessary configuration files for it to work properly. At first, I had problems getting a simple centred sentence to display properly on the screen:
+
+
+I kept changing the configuration files, adding rotations, offsets, activating colour inversion, indicating the use of BGR, etc. With all that, the test code I had finally worked, displaying the phrase ‘Hello World!’ centred in white on a black background:
+
+Then I started to operate the touchscreen using this library with a code that would help me calibrate it. It would print the RAW values through the serial port so that I could then convert them to x and y coordinates on the screen. The first attempts did not detect the touch, leaving the library itself to handle that event, which led me to struggle with the touch configuration. Once I succeeded, I noted the RAW values I obtained when touching each corner of the screen and did the mapping, obtaining consistent values such as 0.0 in the upper left corner, which increase as you move away from that corner. Los valores RAW que obtuve fueron los siguientes:
+```cpp
+// Valores calibrados
+#define RAW_X_MIN  130
+#define RAW_X_MAX  3710
+#define RAW_Y_MIN  250
+#define RAW_Y_MAX  3840
+```
 ---
 
 # ⬇️ ALTERNATIVE ⬇️
