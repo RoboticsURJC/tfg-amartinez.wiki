@@ -73,8 +73,12 @@ This library is designed to create dynamic interfaces with widgets and graphics,
 
 When changing libraries, because LVGL also implements visuals in addition to touch, I had to regenerate all the necessary configuration files for it to work properly. At first, I had problems getting a simple centred sentence to display properly on the screen:
 
+<img width="1200" height="396" alt="fallos_pantalla" src="https://github.com/user-attachments/assets/3cfd4474-893b-434d-9061-2de9a19f3778" />
 
 I kept changing the configuration files, adding rotations, offsets, activating colour inversion, indicating the use of BGR, etc. With all that, the test code I had finally worked, displaying the phrase ‘Hello World!’ centred in white on a black background:
+
+<img width="1200" height="396" alt="hello_world" src="https://github.com/user-attachments/assets/59bdaedb-28c9-4dd8-9ace-1b4e0561b9b5" />
+
 
 Then I started to operate the touchscreen using this library with a code that would help me calibrate it. It would print the RAW values through the serial port so that I could then convert them to x and y coordinates on the screen. The first attempts did not detect the touch, leaving the library itself to handle that event, which led me to struggle with the touch configuration. Once I succeeded, I noted the RAW values I obtained when touching each corner of the screen and did the mapping, obtaining consistent values such as 0.0 in the upper left corner, which increase as you move away from that corner. Los valores RAW que obtuve fueron los siguientes:
 ```cpp
