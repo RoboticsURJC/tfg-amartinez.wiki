@@ -88,6 +88,17 @@ Then I started to operate the touchscreen using this library with a code that wo
 #define RAW_Y_MIN  250
 #define RAW_Y_MAX  3840
 ```
+
+#### ⁉️​ Issues with different versions of the library
+
+All the tests and progress I have made so far have been with version 9.4.0 of the library, but this has some limitations, such as using custom external fonts. In my case, I was interested in using them because the maximum font size included in the library was 48px, and I was interested in larger sizes so that, for example, the time could be displayed in a way that was easy to see.
+
+At that point, I had managed to display the logo centred and in colour for a few seconds and then add a start button that took you to the time and date. The result I obtained was as follows:
+
+https://github.com/user-attachments/assets/b726911e-a5d2-42e7-a987-e4cde5cea281
+
+It wasn't bad, but I knew it could be better, so I looked for a way to use external fonts that I could customise. In another section, I will explain how they are generated, but unfortunately, with this version of the library, I couldn't get it to display. Looking for a solution, I tried using an earlier version, 8.X.0, to try to improve the graphics and be able to use a tool to generate fonts that the latest versions of the library did not have. The latter is because the LVGL website itself has a generator for custom font files from your .ttf file, but the website generates them for LVGL 8. I tried other methods to generate them, but the same thing happened: the generated files were compatible with LVGL 8 and not LVGL 9. 
+
 ---
 
 # ⬇️ ALTERNATIVE ⬇️
