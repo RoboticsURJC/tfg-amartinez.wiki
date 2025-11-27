@@ -15,6 +15,23 @@ Finally, I had to ask for help at the place where I was doing my internship so t
 
 ![PCB_atras](https://github.com/user-attachments/assets/0171f717-9694-4d52-b295-29558916dd6d)
 
+---
 For my part, I tried to solder other components I needed with the normal soldering iron, such as the USB-C connector with its wiring to then try to solder it to the aforementioned PCB. This was the first result I obtained after a few attempts in which I accidentally joined some solder due to the tiny space and short circuit. As a first attempt, it's not bad, but I'll have to improve it to achieve a more reliable final result.
 
 ![USB_C_1](https://github.com/user-attachments/assets/b718f7b2-1f24-4924-81a1-3fb975828065)
+
+---
+
+Continuing with the hardware development, I proceeded to solder the PCB that serves as a connection between the different beds of the pill dispenser. Since I only have male headers, I soldered those to the PCB for the time being. I don't have much experience soldering but I started by applying tin to the PCB connectors. 
+
+![Conector_pcb_sin](https://github.com/user-attachments/assets/ef2c45da-bfa3-4702-a3ae-432f5a35e260)
+
+I made my first attempt without tinning the headers pins, and it went wrong because the connections didn't work when I checked them with the multimeter:
+![Conector_pcb_mal](https://github.com/user-attachments/assets/34634b9e-6d03-48e3-bcd5-f378e901f0ca)
+
+
+Then I tried again, this time soldering the pins as well, and I got the following functional result:
+![Conector_pcb_bien](https://github.com/user-attachments/assets/f66bcea1-3d28-44b0-85ba-4445db3f0674)
+
+
+I still need to solder the motor and the female headers to the PCB output, but for now I've achieved quite a lot.
