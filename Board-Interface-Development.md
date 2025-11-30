@@ -100,7 +100,7 @@ https://github.com/user-attachments/assets/b726911e-a5d2-42e7-a987-e4cde5cea281
 It wasn't bad, but I knew it could be better, so I looked for a way to use external fonts that I could customise. In another section, I will explain how they are generated, but unfortunately, with this version of the library, I couldn't get it to display. Looking for a solution, I tried using an earlier version, 8.X.0, to try to improve the graphics and be able to use a tool to generate fonts that the latest versions of the library did not have. The latter is because the LVGL website itself has a generator for custom font files from your .ttf file, but the website generates them for LVGL 8. I tried other methods to generate them, but the same thing happened: the generated files were compatible with LVGL 8 and not LVGL 9. 
 
 
-## ➡️​ **Custom external fonts**
+## ​🔡​​ **Custom external fonts** ​🔡​
 
 Below, I will outline the step-by-step process I had to follow to obtain the external source files that can be used with LVGL.
 ### 1️⃣ INSTALL NODE.JS [Linux (Debian / Ubuntu)]
