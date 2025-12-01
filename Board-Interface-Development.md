@@ -99,6 +99,8 @@ https://github.com/user-attachments/assets/b726911e-a5d2-42e7-a987-e4cde5cea281
 
 It wasn't bad, but I knew it could be better, so I looked for a way to use external fonts that I could customise. In another section, I will explain how they are generated, but unfortunately, with this version of the library, I couldn't get it to display. Looking for a solution, I tried using an earlier version, 8.X.0, to try to improve the graphics and be able to use a tool to generate fonts that the latest versions of the library did not have. The latter is because the LVGL website itself has a generator for custom font files from your .ttf file, but the website generates them for LVGL 8. I tried other methods to generate them, but the same thing happened: the generated files were compatible with LVGL 8 and not LVGL 9. 
 
+After trying several methods, I finally managed to use external fonts using version 8.4.0 of LVGL. I had to find the right configuration to use them in the code, which I explain in the section below. Now that I've achieved this, I'm also better organising the code into modules for Wi-Fi, the clock, the home screen, etc., and this is what I currently have:
+
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
 
