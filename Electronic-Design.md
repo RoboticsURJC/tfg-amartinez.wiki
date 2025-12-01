@@ -34,4 +34,10 @@ Then I tried again, this time soldering the pins as well, and I got the followin
 ![Conector_pcb_bien](https://github.com/user-attachments/assets/f66bcea1-3d28-44b0-85ba-4445db3f0674)
 
 
-I still need to solder the motor and the female headers to the PCB output, but for now I've achieved quite a lot.
+I still need to solder the motor and the female headers to the PCB output, but for now I've achieved quite a lot. I have managed to solder the motor to the connection PCB. At the moment I don't have the female header, but I will solder it when I get it. This is what I have right now:
+
+![PCB-motor](https://github.com/user-attachments/assets/23dbfb0c-798c-42ae-8131-c75f5e7390a1)
+
+
+
+![PCB-motor2](https://github.com/user-attachments/assets/d13ecafc-b24e-4922-8929-5daa91402a0d)
