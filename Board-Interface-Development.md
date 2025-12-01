@@ -102,6 +102,10 @@ It wasn't bad, but I knew it could be better, so I looked for a way to use exter
 After trying several methods, I finally managed to use external fonts using version 8.4.0 of LVGL. I had to find the right configuration to use them in the code, which I explain in the section below. Now that I've achieved this, I'm also better organising the code into modules for Wi-Fi, the clock, the home screen, etc., and this is what I currently have:
 
 
+https://github.com/user-attachments/assets/0b944f96-4de3-45fb-aa7b-575f5b7ca1ca
+
+
+
 ## ​🔡​​ **Custom external fonts** ​🔡​
 
 Below, I will outline the step-by-step process I had to follow to obtain the external source files that can be used with LVGL.
