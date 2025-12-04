@@ -18,6 +18,9 @@ Finally, I had to ask for help at the place where I was doing my internship so t
 ---
 For my part, I tried to solder other components I needed with the normal soldering iron, such as the USB-C connector with its wiring to then try to solder it to the aforementioned PCB. This was the first result I obtained after a few attempts in which I accidentally joined some solder due to the tiny space and short circuit. As a first attempt, it's not bad, but I'll have to improve it to achieve a more reliable final result.
 
+
+<img width="996" height="772" alt="USB-C_connector_diagram" src="https://github.com/user-attachments/assets/c29117e8-e9a8-4553-8404-3100269c9c12" />
+
 ![USB_C_1](https://github.com/user-attachments/assets/b718f7b2-1f24-4924-81a1-3fb975828065)
 
 ---
