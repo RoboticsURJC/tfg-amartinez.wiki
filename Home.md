@@ -12,3 +12,7 @@ In this wiki you will find the development of my Bachelor's Degree Final Project
 3. **Software Development**
    - [App Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/App-development)
    - [Board Interface Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Board-Interface-Development)
+
+<div align="center">
+<img width="500" height="500" alt="logo_mymeds" src="https://github.com/user-attachments/assets/c476e96e-9772-4c01-ae8c-7f77dee914d6" />
+</div>
