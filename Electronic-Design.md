@@ -44,3 +44,13 @@ I still need to solder the motor and the female headers to the PCB output, but f
 
 
 ![PCB-motor2](https://github.com/user-attachments/assets/d13ecafc-b24e-4922-8929-5daa91402a0d)
+
+To start with the complex parts, I soldered the necessary cables to the base PCB. I decided to use female Dupont cables so that the board can be connected and disconnected as desired, giving it greater versatility and reusability. First, I soldered the cables connected to the ESP32, starting with those for the LCD kit (GND, SDA, SCL, +3.3V):
+
+![PCB_cables_LCD1](https://github.com/user-attachments/assets/96ec4c2b-21b5-4dde-8d75-a6a893e7ccd3)
+
+![PCB_cables_LCD2](https://github.com/user-attachments/assets/09e890d8-a742-44a5-9f3f-a132deafc9d0)
+
+Then I soldered the D+, D- and +5V(IN) cables from the USB-C connector through the base PCB:
+![PCB_cables_LCD3](https://github.com/user-attachments/assets/10a3239a-1622-40ce-9952-30f5ac7da64e)
+
