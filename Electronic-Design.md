@@ -54,3 +54,12 @@ To start with the complex parts, I soldered the necessary cables to the base PCB
 Then I soldered the D+, D- and +5V(IN) cables from the USB-C connector through the base PCB:
 ![PCB_cables_LCD3](https://github.com/user-attachments/assets/10a3239a-1622-40ce-9952-30f5ac7da64e)
 
+---
+After many failed attempts due to the millimetric soldering, I managed to solder the cables that connect the ESP32 to the project's base PCB. These are very delicate solder joints that I will have to protect with hot silicone so that they do not break later on. I have opted to use female Dupont cables so that I can easily connect the PCB and use it for other things. The result was as follows:
+
+
+![WhatsApp Image 2026-01-06 at 13 38 50](https://github.com/user-attachments/assets/79eeb935-1d88-482c-9791-d1d3dab7fe8b)
+
+
+Because I soldered wires to the board, the screen is not working properly now, as power is being diverted to those wires. I hope that once I have soldered all the basics between the two boards and the power is coming in externally from the USB-C, this problem will be solved, as I cannot continue with the board right now because it needs more power to generate the QR code it uses to connect to Wi-Fi.
+
