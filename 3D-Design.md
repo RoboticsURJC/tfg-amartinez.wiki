@@ -15,6 +15,8 @@ I am continuing with the 3D design of the pill box, based on a circular design, 
 
 ![WhatsApp Image 2026-01-07 at 18 28 25](https://github.com/user-attachments/assets/36002e88-f048-451d-9cb6-41e025534791)
 
+[3D visuals - Pillbox base (Phase 1)](https://sketchfab.com/3d-models/base-fase1-pastillero-4b3922de46e74ae49eba9cfbe1670500)
+
 The next thing I will do is take measurements of the base PCB to design its mounting, as well as the area where the USB-C connector was located to power the device.
 
 
