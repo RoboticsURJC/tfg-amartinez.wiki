@@ -11,5 +11,11 @@ First of all, I have designed the part of the device where the touch screen is i
 
 The idea behind this design is that it should have, in addition to an accessible slot, an inclination of the screen for ease of use and viewing. The rest of the structure will be added to this piece in the design, which will also be modified and adapted to the user's needs and to the dimensions of the prints available for our printer model. The latter is due to the size limits of the printing beds of the printer I have available for the development of the TFG.
 
+I am continuing with the 3D design of the pill box, based on a circular design, which I believe to be the most appropriate as the beds where the pills are placed will have a rotational movement. I have added a recess with a ramp and a flat area at the end so that the pills can be dispensed when it is time to take them. The result is as follows:
+
+![WhatsApp Image 2026-01-07 at 18 28 25](https://github.com/user-attachments/assets/36002e88-f048-451d-9cb6-41e025534791)
+
+The next thing I will do is take measurements of the base PCB to design its mounting, as well as the area where the USB-C connector was located to power the device.
+
 
 
