@@ -7,7 +7,7 @@ First of all, I have designed the part of the device where the touch screen is i
 ![Screenshot from 2025-02-26 19-54-22](https://github.com/user-attachments/assets/e8b00d21-b458-4bd9-a23a-23dbcf7fed2c)
 
 
-[3D visuals](https://skfb.ly/pu7RN)
+[3D visuals - Screen holder](https://skfb.ly/pu7RN)
 
 The idea behind this design is that it should have, in addition to an accessible slot, an inclination of the screen for ease of use and viewing. The rest of the structure will be added to this piece in the design, which will also be modified and adapted to the user's needs and to the dimensions of the prints available for our printer model. The latter is due to the size limits of the printing beds of the printer I have available for the development of the TFG.
 
