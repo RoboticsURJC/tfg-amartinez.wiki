@@ -19,5 +19,7 @@ I am continuing with the 3D design of the pill box, based on a circular design, 
 
 The next thing I will do is take measurements of the base PCB to design its mounting, as well as the area where the USB-C connector was located to power the device.
 
+<div class="sketchfab-embed-wrapper"> <iframe title="Base_fase1_pastillero" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/4b3922de46e74ae49eba9cfbe1670500/embed"> </iframe> <p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;"> <a href="https://sketchfab.com/3d-models/base-fase1-pastillero-4b3922de46e74ae49eba9cfbe1670500?utm_medium=embed&utm_campaign=share-popup&utm_content=4b3922de46e74ae49eba9cfbe1670500" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;"> Base_fase1_pastillero </a> by <a href="https://sketchfab.com/anamaralb?utm_medium=embed&utm_campaign=share-popup&utm_content=4b3922de46e74ae49eba9cfbe1670500" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;"> anamaralb </a> on <a href="https://sketchfab.com?utm_medium=embed&utm_campaign=share-popup&utm_content=4b3922de46e74ae49eba9cfbe1670500" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">Sketchfab</a></p></div>
+
 
 
