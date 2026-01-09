@@ -8,3 +8,7 @@ Below is a video showing the device simulated by the application with what I hav
 
 https://github.com/user-attachments/assets/132e5f03-8253-4989-8bbc-b355913a2cb1
 
+Since I have to finish soldering components in order to continue using the ESP32, the next step I took in developing the app was to simulate the QR scanner for the board's Wi-Fi connection. The structure of the simulation will make it direct and easy to scan when I move on to the real scan, without having to get stuck now in the development of the mobile application. With this progress, the application is in this phase:
+
+
+
