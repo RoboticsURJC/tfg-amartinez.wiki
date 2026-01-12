@@ -12,4 +12,12 @@ Since I have to finish soldering components in order to continue using the ESP32
 
 https://github.com/user-attachments/assets/affa2861-cf50-4997-9b16-a0ec65c78e8c
 
+---
+Before continuing, I decided to test what I had on a physical device using an Android mobile phone I had. When I ran it, I saw that the application did not behave the same way on the simulator as it did on the mobile phone because the simulator allows errors and actions that Android does not actually allow. 
+
+After resolving these issues, which were based on the design of the logo I had and a structural error in the tablet configuration fragment, the result once it was functional was as follows:
+
+From that moment on, I decided to test everything I developed on my mobile device to avoid future problems and wasted time.
+
+
 
