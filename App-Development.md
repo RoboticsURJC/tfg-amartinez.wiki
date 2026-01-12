@@ -17,6 +17,10 @@ Before continuing, I decided to test what I had on a physical device using an An
 
 After resolving these issues, which were based on the design of the logo I had and a structural error in the tablet configuration fragment, the result once it was functional was as follows:
 
+
+https://github.com/user-attachments/assets/da9a6249-aae3-447a-b697-adfc8371dd8a
+
+
 From that moment on, I decided to test everything I developed on my mobile device to avoid future problems and wasted time.
 
 
