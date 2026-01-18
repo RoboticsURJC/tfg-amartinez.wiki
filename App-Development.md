@@ -23,5 +23,11 @@ https://github.com/user-attachments/assets/da9a6249-aae3-447a-b697-adfc8371dd8a
 
 From that moment on, I decided to test everything I developed on my mobile device to avoid future problems and wasted time.
 
+Continuing with the development of the pillbox configuration, I started with the first screen dedicated to configuring pill doses. To do this, I took into account the options available when configuring a dose, such as the time, the medicines, the days they are taken, and whether reminders and/or advance notifications are activated.
+
+As it is currently simulated, I created it with a simple fragment in which I simulate a dose that later, when it is real, will only need to be subtly adapted to use the actual data. It also has options to delete the dose, edit it, and add a new one. As you will see below, the deletion of doses is already implemented as it is part of the fragment itself, whereas editing or adding doses will be the next steps. I have implemented a status to identify whether or not there are doses configured and, depending on that status, the layout of the aforementioned list of doses is displayed, or else the layout indicating that there are no doses and allowing one to be added.
+
+https://github.com/user-attachments/assets/5b0fabb3-44ff-487e-a35f-9556f40f5ff7
+
 
 
