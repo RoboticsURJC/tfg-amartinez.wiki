@@ -29,5 +29,14 @@ As it is currently simulated, I created it with a simple fragment in which I sim
 
 https://github.com/user-attachments/assets/5b0fabb3-44ff-487e-a35f-9556f40f5ff7
 
+The next step would be the screen where you configure or edit a dose. This screen shows the time, days of the week, medications for the dose and quantity, activation of the reminder for the dose, and the possibility of a pre-reminder alert, which can be set for 5, 10, 15, 20, and 30 minutes before the reminder.
+
+In addition, I have applied restrictions so that the dose cannot be saved without at least one time, one day, and one medication with its quantity being specified. 
+
+For now, it is still simulated, but the next step I will take is to allow more than one medication per dose and create a Take data model so that doses can be saved, even if not yet in real time. This will make it easier to adapt later. The result of this latest update is as follows:
+
+https://github.com/user-attachments/assets/99d8c1d5-9ef7-48ae-aff6-25b1a5716286
+
+
 
 
