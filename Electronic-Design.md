@@ -61,5 +61,18 @@ After many failed attempts due to the millimetric soldering, I managed to solder
 ![WhatsApp Image 2026-01-06 at 13 38 50](https://github.com/user-attachments/assets/79eeb935-1d88-482c-9791-d1d3dab7fe8b)
 
 
-Because I soldered wires to the board, the screen is not working properly now, as power is being diverted to those wires. I hope that once I have soldered all the basics between the two boards and the power is coming in externally from the USB-C, this problem will be solved, as I cannot continue with the board right now because it needs more power to generate the QR code it uses to connect to Wi-Fi.
+Because I soldered wires to the board, the screen is not working properly now, as power is being diverted to those wires. 
+I hope that once I have soldered all the basics between the two boards and the power is coming in externally from the USB-C, this problem will be solved, as I cannot continue with the board right now because it needs more power to generate the QR code it uses to connect to Wi-Fi.
+
+Finally, I soldered the USB to the base PCB to see if that would solve the problem. As for the USB-C, I decided to get one that already came with cables because the one I made initially broke at the slightest touch. The soldering turned out like this:
+
+![PCB_cables_USB-C](https://github.com/user-attachments/assets/8d28f729-27e7-4464-b0f0-56bd58b8a7d6)
+
+![PCB_cables_USB-C_2](https://github.com/user-attachments/assets/9425d655-2d01-4518-a4cc-ee6df98a0163)
+
+![ESP32_con_PCB](https://github.com/user-attachments/assets/97b22224-b6c7-42f3-a2f0-2dc58f2bc6af)
+
+Despite having soldered everything, unfortunately, the problem was not solved, and we must find out what the problem is or if something was damaged when soldering the cables to the ESP32.
+
+https://github.com/user-attachments/assets/f88b91b5-c320-436a-929f-b173c4a44404
 
