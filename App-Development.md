@@ -37,6 +37,9 @@ For now, it is still simulated, but the next step I will take is to allow more t
 
 https://github.com/user-attachments/assets/99d8c1d5-9ef7-48ae-aff6-25b1a5716286
 
+In addition to implementing changes to allow for more than one medicine, I have also created data models to facilitate future saving. These models are Medicine, Take, and DayOfWeek, as well as a layout just for medicines. The result is as follows:
+
+https://github.com/user-attachments/assets/d3686501-f45a-492a-83cb-589acbf36dfc
 
 
 
