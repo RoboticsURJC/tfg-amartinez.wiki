@@ -112,7 +112,9 @@ Apparently, the way I was generating the QR code and displaying the logo was not
 
 The screens I designed were for configuring the shots, i.e., when you press the ‘Shot configuration’ button, you go to the configuration home screen where the shots that are already configured are displayed and where you can add or edit shots. Then, whether you add or edit, you go to the configuration screen itself, where you indicate the time of the shot, whether it is repeated on any day (every day, weekdays or customised), whether or not to activate a reminder at the time indicated at the beginning and, finally, whether you want to receive a warning before the indicated time. 
 
-I still need to adjust the functionality so that shots are only displayed in the list if they are saved, and adapt the design of the list. At the moment, it looks like this:
+I still need to adjust the functionality so that takes are only shown in the list if they are saved, adapt the list design, add a back button, and finish the take saving logic. At the moment, it looks like this:
+
+
 
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
