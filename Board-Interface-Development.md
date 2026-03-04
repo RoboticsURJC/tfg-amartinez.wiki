@@ -104,6 +104,15 @@ After trying several methods, I finally managed to use external fonts using vers
 
 https://github.com/user-attachments/assets/0b944f96-4de3-45fb-aa7b-575f5b7ca1ca
 
+---
+
+As indicated in the section of the wiki where I discuss the development of the [electronic design](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Electronic-Design), after soldering the necessary cables to the ESP32, problems arose with the operation of the developed interface. I tried to find out if it was a technical problem with amperage or something similar, and finally I moved on to see if it was a problem with the code. 
+
+Apparently, the way I was generating the QR code and displaying the logo was not correct, and over time it ended up failing. I had to modify that and, once it was fixed, correct small errors in the rest of the screens I had designed so that they would look as they should. 
+
+The screens I designed were for configuring the shots, i.e., when you press the ‘Shot configuration’ button, you go to the configuration home screen where the shots that are already configured are displayed and where you can add or edit shots. Then, whether you add or edit, you go to the configuration screen itself, where you indicate the time of the shot, whether it is repeated on any day (every day, weekdays or customised), whether or not to activate a reminder at the time indicated at the beginning and, finally, whether you want to receive a warning before the indicated time. 
+
+I still need to adjust the functionality so that shots are only displayed in the list if they are saved, and adapt the design of the list. At the moment, it looks like this:
 
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
