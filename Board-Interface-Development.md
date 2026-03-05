@@ -115,7 +115,7 @@ The screens I designed were for configuring the shots, i.e., when you press the 
 I still need to adjust the functionality so that takes are only shown in the list if they are saved, adapt the list design, add a back button, and finish the take saving logic. At the moment, it looks like this:
 
 
-
+https://github.com/user-attachments/assets/17a57292-8cda-4ad9-bf6f-3fb180cec141
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
 
