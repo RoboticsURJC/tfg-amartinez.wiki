@@ -19,7 +19,16 @@ I am continuing with the 3D design of the pill box, based on a circular design, 
 
 The next thing I will do is take measurements of the base PCB to design its mounting, as well as the area where the USB-C connector was located to power the device.
 
-<div class="sketchfab-embed-wrapper"> <iframe title="Base_fase1_pastillero" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/4b3922de46e74ae49eba9cfbe1670500/embed"> </iframe> <p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;"> <a href="https://sketchfab.com/3d-models/base-fase1-pastillero-4b3922de46e74ae49eba9cfbe1670500?utm_medium=embed&utm_campaign=share-popup&utm_content=4b3922de46e74ae49eba9cfbe1670500" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;"> Base_fase1_pastillero </a> by <a href="https://sketchfab.com/anamaralb?utm_medium=embed&utm_campaign=share-popup&utm_content=4b3922de46e74ae49eba9cfbe1670500" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;"> anamaralb </a> on <a href="https://sketchfab.com?utm_medium=embed&utm_campaign=share-popup&utm_content=4b3922de46e74ae49eba9cfbe1670500" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">Sketchfab</a></p></div>
+I continued with the design of the pillbox base, adding the mount for the base PCB, the USB-C connector, speaker grilles, and a recess for the pulse and oxygenation sensor if there was time, as well as brackets to attach the base lid, which will later be joined to the first layer of pills. El diseño es el siguiente:
+
+<img width="1236" height="1015" alt="Screenshot from 2026-03-14 12-22-56" src="https://github.com/user-attachments/assets/be820e70-d947-44d2-8e86-d0f3033635d1" />
+
+[3D visuals - Pillbox base (Phase 2)](https://skfb.ly/pHzVs)
+
+I finally printed it; here is the printing process and how the printed part turned out. I need to make some adjustments so that the PCB fits better, as the solder pins are sticking out, but the part is otherwise fine.
+
+
+![Impresion_base_final](https://github.com/user-attachments/assets/6ace04e4-9c49-4b04-bdda-a3152d3f3523)
 
 
 
