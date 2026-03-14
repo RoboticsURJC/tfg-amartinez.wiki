@@ -76,3 +76,14 @@ Despite having soldered everything, unfortunately, the problem was not solved, a
 
 https://github.com/user-attachments/assets/f88b91b5-c320-436a-929f-b173c4a44404
 
+I finally managed to sort out the problem after soldering the wires, as it turned out to be a coding issue rather than an electronic fault.
+
+---
+I then put everything together with the servo to check that the voltages were coming through properly and that everything was working correctly. The image below shows the assembly, and you can see it in action in the [Board Interface Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Board-Interface-Development) section.
+
+![ESP32_montaje_motor](https://github.com/user-attachments/assets/295e1826-d195-4928-a07c-943e1ed191ae)
+
+To power it, I use a USB-C charger with a 5V, 3A output. The specifications of this particular charger are as follows: 
+
+![cargador](https://github.com/user-attachments/assets/c7570d70-d17f-4d9a-a676-f54004db1e00)
+
