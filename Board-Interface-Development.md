@@ -117,6 +117,14 @@ I still need to adjust the functionality so that takes are only shown in the lis
 
 https://github.com/user-attachments/assets/17a57292-8cda-4ad9-bf6f-3fb180cec141
 
+---
+
+Before continuing with the development of the interface, I tested the servo’s operation using the ESP32, connected to a power source rather than to the computer, as this is how it will actually work. I simply created a test script in its own environment, separate from the main project, and it worked perfectly, as can be seen in the video. The charger’s assembly and specifications are in the [Electronic Designed](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Electronic-Design) section.
+
+https://github.com/user-attachments/assets/6d3bf2a0-757a-47d9-b9b2-db871755f1e6
+
+
+
 ## ​🔡​​ **Custom external fonts** ​🔡​
 
 Below, I will outline the step-by-step process I had to follow to obtain the external source files that can be used with LVGL.
