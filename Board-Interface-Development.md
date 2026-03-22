@@ -123,6 +123,17 @@ Before continuing with the development of the interface, I tested the servo’s 
 
 https://github.com/user-attachments/assets/6d3bf2a0-757a-47d9-b9b2-db871755f1e6
 
+---
+Continuing with the interface, I have finished designing the settings for the readings and the data storage system. Pending synchronisation with the mobile app when possible, this is the current status of the section dedicated to configuring medication readings from the ESP32:
+
+
+https://github.com/user-attachments/assets/3fc3861a-3a5d-4861-a2b4-72746eb05903
+
+---
+The next step was to design the button screen displaying today’s doses. On this screen, you can see the doses assigned to the current day and open the drop-down menu to view the dose settings. When synchronised with the mobile phone, if the medicines for that dose have been added, the idea is that they will also be displayed in that drop-down menu. The result is as follows:
+
+
+https://github.com/user-attachments/assets/d0e3d4b8-b9a8-4dd1-a5ab-aa29ad61d5a8
 
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
