@@ -87,3 +87,9 @@ To power it, I use a USB-C charger with a 5V, 3A output. The specifications of t
 
 ![cargador](https://github.com/user-attachments/assets/c7570d70-d17f-4d9a-a676-f54004db1e00)
 
+---
+To add the functionality of measuring heart rate and blood oxygen levels, I have prepared a MAX30102 sensor with the relevant pins, which we will then connect to the circuit board using a mini breadboard. Here is the sensor:
+
+![collage_sensor](https://github.com/user-attachments/assets/b3c039af-ff90-46a3-983b-5f1fb7629c51)
+
+
