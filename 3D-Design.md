@@ -30,5 +30,8 @@ I finally printed it; here is the printing process and how the printed part turn
 
 ![Impresion_base_final](https://github.com/user-attachments/assets/6ace04e4-9c49-4b04-bdda-a3152d3f3523)
 
+The next thing I designed was the lid for the base of the pill dispenser, which will serve as the base and connect to the rotating pill trays. The design is as follows:
 
+<img width="984" height="918" alt="Captura de pantalla 2026-03-23 121638" src="https://github.com/user-attachments/assets/9ff10cf7-689c-474a-9d27-ce96ef67c3e2" />
 
+[3D visuals - Pillbox base lid](https://skfb.ly/pHN7v)
