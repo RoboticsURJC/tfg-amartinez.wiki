@@ -35,3 +35,8 @@ The next thing I designed was the lid for the base of the pill dispenser, which 
 <img width="984" height="918" alt="Captura de pantalla 2026-03-23 121638" src="https://github.com/user-attachments/assets/9ff10cf7-689c-474a-9d27-ce96ef67c3e2" />
 
 [3D visuals - Pillbox base lid](https://skfb.ly/pHN7v)
+
+Once the part has been printed, this is what it looks like when assembled:
+
+![Impresion_tapa_base](https://github.com/user-attachments/assets/94694b71-1af6-418a-bc48-003e75204065)
+
