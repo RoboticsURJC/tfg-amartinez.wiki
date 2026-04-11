@@ -92,4 +92,9 @@ To add the functionality of measuring heart rate and blood oxygen levels, I have
 
 ![collage_sensor](https://github.com/user-attachments/assets/b3c039af-ff90-46a3-983b-5f1fb7629c51)
 
+Given that the sensor also uses SDA and SCL for communication, the solution I have adopted is to use a breadboard to make the connections in parallel with those on the main PCB. In this way, the ESP32 can communicate with both the servo and the sensor via their SDA and SCL connections, and both receive the necessary power directly through the PCB, which is connected to the 5V USB-C charging port.
+
+To this end, I have created a simple visual representation in Fritzing of how the connections would look:
+
+<img width="1301" height="801" alt="Screenshot from 2026-04-11 19-33-43" src="https://github.com/user-attachments/assets/f9ad647f-b4fa-43dc-85c6-2689c3b56329" />
 
