@@ -41,5 +41,19 @@ In addition to implementing changes to allow for more than one medicine, I have 
 
 https://github.com/user-attachments/assets/d3686501-f45a-492a-83cb-589acbf36dfc
 
+---
+
+The following updates focus on synchronising the app and the ESP. First, I ensured that the app and the ESP could connect efficiently and in a user-friendly manner. I also made sure that the app would automatically detect whether the ESP was connected or not, even after the app’s data had been cleared or the ESP had been restarted.
+
+
+https://github.com/user-attachments/assets/fbf8aa76-ad0e-4d65-a6ff-4f692c270648
+
+
+
+
+
+
+
+
 
 
