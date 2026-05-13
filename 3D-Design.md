@@ -40,3 +40,12 @@ Once the part has been printed, this is what it looks like when assembled:
 
 ![Impresion_tapa_base](https://github.com/user-attachments/assets/94694b71-1af6-418a-bc48-003e75204065)
 
+---
+
+The next steps in the design of the components would be the pill tray and the possible dispensing mechanisms. For the time being, I have designed the pill tray to use a spring-loaded ratchet mechanism and a small brake/lock to ensure that it moves one position with each push. The two components are as follows:
+
+* Pill tray:
+
+* Spring-loaded ratchet mechanism:
+
+
