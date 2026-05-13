@@ -46,6 +46,12 @@ The next steps in the design of the components would be the pill tray and the po
 
 * Pill tray:
 
+<img width="1648" height="886" alt="Captura de pantalla 2026-05-13 130926" src="https://github.com/user-attachments/assets/0a579e9d-c6d1-41a1-a125-fdc0f80eae53" />
+
+<img width="2048" height="900" alt="cama_pastillero_trinquete" src="https://github.com/user-attachments/assets/867ccc56-8e2f-4733-a0e1-40f5ac94bae7" />
+
+[3D visuals - Pillbox tray ratchet ](https://skfb.ly/pJX8s)
+
 * Spring-loaded ratchet mechanism:
 
 
