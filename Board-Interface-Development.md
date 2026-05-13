@@ -135,6 +135,32 @@ The next step was to design the button screen displaying today’s doses. On thi
 
 https://github.com/user-attachments/assets/d0e3d4b8-b9a8-4dd1-a5ab-aa29ad61d5a8
 
+---
+
+As with the app development section, here are the various videos showing the progress made in data synchronisation—including medication data—and the resulting improvements to the user experience:
+
+* Automatic detection:
+
+https://github.com/user-attachments/assets/ad75a28f-a7be-407b-a182-e3642a43392b
+
+* Sync of medicines v1:
+
+https://github.com/user-attachments/assets/5d215eb5-4dd9-4a15-8988-0d7d079dffcc
+
+* Two-way medicine synchronisation:
+
+https://github.com/user-attachments/assets/facad177-ea15-4f00-bafd-31188713f4b6
+
+* Improving the user experience for medicines:
+
+https://github.com/user-attachments/assets/bac848e8-3537-4fc6-a487-cc0513627540
+
+
+I have also added the medication data to the figures shown for today:
+
+
+https://github.com/user-attachments/assets/31305a7a-7ce8-45bd-9e2d-4d998419fab5
+
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
 
