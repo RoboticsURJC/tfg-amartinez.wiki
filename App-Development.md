@@ -62,6 +62,13 @@ https://github.com/user-attachments/assets/910ee094-eb81-45a9-9171-a720f3361436
 
 https://github.com/user-attachments/assets/1ee89c9a-b91d-4830-87cf-ea3a44e6ecf3
 
+---
+
+Finally, I’ve added the option to view today’s takes in the app, just as you can on the ESP, and I’ve also included information on what the next take of the day is:
+
+https://github.com/user-attachments/assets/48265419-989a-4916-89fe-9a8877d638ae
+
+
 
 
 
