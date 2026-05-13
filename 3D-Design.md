@@ -54,4 +54,7 @@ The next steps in the design of the components would be the pill tray and the po
 
 * Spring-loaded ratchet mechanism:
 
+<img width="2048" height="1152" alt="Trinquete_mecanismo" src="https://github.com/user-attachments/assets/6b6d916e-9156-41fa-9006-44217375a7e4" />
 
+The ratchet mechanism is from the repository I used as inspiration; you can find it at the following link:
+[Spring-loaded ratchet mechanism](https://makerworld.com/es/models/389626-automatic-pill-dispenser#profileId-290681)
