@@ -48,10 +48,19 @@ The following updates focus on synchronising the app and the ESP. First, I ensur
 
 https://github.com/user-attachments/assets/fbf8aa76-ad0e-4d65-a6ff-4f692c270648
 
+The next step was to synchronise data from both systems and add a medication option to the ESP’s dosing settings. To make this easier, I created a repository for adding medications within the app, in the ‘Medications’ section on the home screen. This way, the app automatically sends the medications, along with the scheduled doses, to the ESP and vice versa. The aim of all this is so that if either system encounters problems and loses data, the other can serve as a backup. This is the first version, where I haven’t yet improved the UX, and the medications only synchronised if you first went into the dosing settings:
 
 
+https://github.com/user-attachments/assets/402c18c0-6ee3-4d60-87eb-2c69a2d4d48a
 
 
+The next version already includes the fixes for UX and synchronisation, meaning that all data is now sent and received as soon as the app is opened. First, here is a video showing the fixed two-way synchronisation, followed by the video of the final UX:
+
+
+https://github.com/user-attachments/assets/910ee094-eb81-45a9-9171-a720f3361436
+
+
+https://github.com/user-attachments/assets/1ee89c9a-b91d-4830-87cf-ea3a44e6ecf3
 
 
 
