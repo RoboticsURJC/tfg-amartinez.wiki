@@ -98,3 +98,8 @@ To this end, I have created a simple visual representation in Fritzing of how th
 
 <img width="1301" height="801" alt="Screenshot from 2026-04-11 19-33-43" src="https://github.com/user-attachments/assets/f9ad647f-b4fa-43dc-85c6-2689c3b56329" />
 
+---
+
+As the cables soldered to the ESP have solder joints that can break easily, after this happened to one of the cables, I decided to use hot silicone to protect the solder joints and secure the cables to the ESP. This prevents the solder joints from being subjected to bending and twisting, thus stopping them from breaking:
+
+<img width="2048" height="650" alt="solucion_silicona_soldaduras" src="https://github.com/user-attachments/assets/1dce0366-08a5-4c6d-a99e-c542389fac86" />
