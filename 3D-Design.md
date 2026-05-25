@@ -58,3 +58,14 @@ The next steps in the design of the components would be the pill tray and the po
 
 The ratchet mechanism is from the repository I used as inspiration; you can find it at the following link:
 [Spring-loaded ratchet mechanism](https://makerworld.com/es/models/389626-automatic-pill-dispenser#profileId-290681)
+
+---
+
+The next design was that of the pill-shaped bed base, on which the circular bed rests and which houses the servo and the mechanism that moves the bed:
+
+<img width="1502" height="700" alt="Captura de pantalla 2026-05-25 200527" src="https://github.com/user-attachments/assets/9bc8d4db-12ee-4c4a-bc86-ac2e0913cec1" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-05-25 at 20 08 30" src="https://github.com/user-attachments/assets/be9a9a12-8494-409c-8195-bb263234fd90" />
+
+
+[3D visuals - Base bed pills ](https://skfb.ly/pKw7X)
