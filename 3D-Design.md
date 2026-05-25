@@ -65,7 +65,26 @@ The next design was that of the pill-shaped bed base, on which the circular bed 
 
 <img width="1502" height="700" alt="Captura de pantalla 2026-05-25 200527" src="https://github.com/user-attachments/assets/9bc8d4db-12ee-4c4a-bc86-ac2e0913cec1" />
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-05-25 at 20 08 30" src="https://github.com/user-attachments/assets/be9a9a12-8494-409c-8195-bb263234fd90" />
-
+<img width="1600" height="700" alt="WhatsApp Image 2026-05-25 at 20 08 30" src="https://github.com/user-attachments/assets/be9a9a12-8494-409c-8195-bb263234fd90" />
 
 [3D visuals - Base bed pills ](https://skfb.ly/pKw7X)
+
+---
+
+I have also designed the dispenser cover with the device name in 3D and the new sprocket, as the previous one was too short:
+
+* Pill box lid:
+
+<img width="1476" height="544" alt="Captura de pantalla 2026-05-25 201143" src="https://github.com/user-attachments/assets/e23f9289-1548-4f4d-afdb-145b70feaab6" />
+
+<img width="1152" height="2048" alt="WhatsApp Image 2026-05-22 at 19 19 32" src="https://github.com/user-attachments/assets/41cdf8b5-b19c-4df4-97b0-712fe129b162" />
+
+[3D visuals - Pill box lid ](https://skfb.ly/pKwpU)
+
+
+* Longer sprocket:
+
+<img width="1281" height="430" alt="Captura de pantalla 2026-05-25 201257" src="https://github.com/user-attachments/assets/b5a99787-219b-47e4-8a68-22df96a414b7" />
+
+[3D visuals - Longer sprocket ](https://skfb.ly/pKwpS)
+
