@@ -179,6 +179,12 @@ I then implemented a feature so that the PIN can only be changed in the app, whi
 
 https://github.com/user-attachments/assets/481bfd5d-c38d-440c-8e63-994e7781e35e
 
+To finalise the PIN synchronisation, I have implemented two-way synchronisation, whereby both devices are kept up to date whenever the PIN is changed on either of them, ensuring it is always the same on both and making it easier for the user. Furthermore, on the ESP, I have implemented a screen timeout, so that if the screen is not touched for, say, one minute, the device locks and switches to the clock screen.
+
+* Two-way PIN synchronisation + ESP timeout:
+
+https://github.com/user-attachments/assets/d603649e-2022-49a9-bab6-8f78ebc47798
+
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
 
