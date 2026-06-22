@@ -106,6 +106,6 @@ For the screen mount, I’ve used the design from the repository that I used as 
 
 Then, to make it easier to collect the tablets, I designed a ‘cup’ into which the tablets fall and can be easily collected:
 
-<img width="1600" height="900" alt="Taza_pastillas" src="https://github.com/user-attachments/assets/9ba97896-6c5b-4f7d-87df-6ab91b88439d" />
+<img width="1600" height="700" alt="Taza_pastillas" src="https://github.com/user-attachments/assets/9ba97896-6c5b-4f7d-87df-6ab91b88439d" />
 
 [3D visuals - Pills cup](https://skfb.ly/pKwpS)
