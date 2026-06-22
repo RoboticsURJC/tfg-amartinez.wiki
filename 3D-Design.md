@@ -90,22 +90,30 @@ I have also designed the dispenser cover with the device name in 3D and the new 
 
 After several sprocket designs, resulting from minor adjustments, the final functional design used to ensure the dispensing mechanism worked correctly was this:
 
-[3D visuals - Final sprocket ](https://skfb.ly/pKwpS)
+<img width="641" height="226" alt="Piñón_final" src="https://github.com/user-attachments/assets/4e4c7b36-3b49-4548-9b4b-8e134bf23579" />
+
+[3D visuals - Final sprocket ](https://skfb.ly/pLrNw)
 
 ---
 
 Also, to allow for positional adjustments, I had to design a hub to change the position of the ratchet spring:
-[3D visuals - Mod Spring Block](https://skfb.ly/pKwpS)
+
+<img width="633" height="293" alt="Bloque_mod_muelle_trinquete" src="https://github.com/user-attachments/assets/2d6d0879-eb44-4dc0-bd0d-b52cc951c873" />
+
+[3D visuals - Mod Spring Block](https://skfb.ly/pLrMR)
 
 ---
 
 For the screen mount, I’ve used the design from the repository that I used as a reference, as it worked well with my pillbox design. It can be found at the following link: [Screen mount](https://makerworld.com/es/models/389626-automatic-pill-dispenser#profileId-290681)
 
+<img width="1600" height="1071" alt="Soporte_pantalla" src="https://github.com/user-attachments/assets/9684f833-f09f-4164-8b32-809bdafc095b" />
 
 ---
 
 Then, to make it easier to collect the tablets, I designed a ‘cup’ into which the tablets fall and can be easily collected:
 
+<img width="896" height="360" alt="Taza_pastillas" src="https://github.com/user-attachments/assets/4e00d46b-241b-4492-b429-24e8a605c031" />
+
 <img width="1600" height="700" alt="Taza_pastillas" src="https://github.com/user-attachments/assets/9ba97896-6c5b-4f7d-87df-6ab91b88439d" />
 
-[3D visuals - Pills cup](https://skfb.ly/pKwpS)
+[3D visuals - Pills cup](https://skfb.ly/pLrMX)
