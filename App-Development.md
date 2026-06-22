@@ -96,3 +96,16 @@ https://github.com/user-attachments/assets/0a7c6a81-ad2b-4321-a431-b59adfd067dd
 To finalise the PIN synchronisation, I have implemented two-way synchronisation, whereby both devices are kept up to date whenever the PIN is changed on either of them, ensuring that it is always the same on both and making it easier for the user.
 
 https://github.com/user-attachments/assets/069a16df-c60d-41d7-9949-ea8ceaf5c472
+
+---
+
+The next step was to expand the functionality of the ESP Settings; I’ll do the same for the app later on. The features are:
+* Show dispenser status
+* Change PIN
+* Synchronise settings
+* Update status
+* Restart device
+* Factory reset with confirmation
+
+https://github.com/user-attachments/assets/e36b33cd-0a00-47e4-a416-f4e7db95d7db
+
