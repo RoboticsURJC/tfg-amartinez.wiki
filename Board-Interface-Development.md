@@ -187,11 +187,27 @@ https://github.com/user-attachments/assets/d603649e-2022-49a9-bab6-8f78ebc47798
 
 ----
 
+The next step was to expand the functionality of the ESP Settings; I’ll do the same for the app later on. The features are:
+* Show dispenser status
+* Change PIN
+* Synchronise settings
+* Update status
+* Restart device
+* Factory reset with confirmation
+
+https://github.com/user-attachments/assets/e36b33cd-0a00-47e4-a416-f4e7db95d7db
+
+---
+
 Continuing with the integration of features, I managed to get the MAX30102 heart rate sensor to work by sharing the SCL and SDA pins with the servo. As for the reading history, I will try to implement synchronisation with the app, the storage method and the display at a later stage. For now, the user interface on the ESP is as follows; bear in mind that this is a low-cost sensor and the measurement is an estimate, but I have achieved an error of ±1/2:
 
 https://github.com/user-attachments/assets/359ca499-f27a-4b5f-b7b6-b7a2551a4e97
 
 As you can see in the video, because it is a low-cost sensor, it struggles to detect the first valid heart rate readings before applying the algorithm to them. At the moment, I don’t display any data until there are 10 valid readings, but I could start showing them to the user earlier, even though the ‘good’ readings only start from the 10th one.
+
+I then developed the functionality for storing and displaying the measurement history in the ESP:
+
+https://github.com/user-attachments/assets/6aee81e1-bca5-416d-8f8a-a8bd3d18d50c
 
 ## ​🔡​​ **Custom external fonts** ​🔡​
 
