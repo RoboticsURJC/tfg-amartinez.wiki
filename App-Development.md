@@ -99,5 +99,9 @@ https://github.com/user-attachments/assets/069a16df-c60d-41d7-9949-ea8ceaf5c472
 
 ---
 
+The next step was to develop the display of the measurement history received by the ESP app, allowing the last 20 measurements to be viewed in a list, all of them to be displayed in a graph, and a PDF to be generated containing all the data. It is also possible to filter by date:
+
+https://github.com/user-attachments/assets/fa29cd5d-9cd1-4d5d-802c-da71a8842ff5
+
 
 
