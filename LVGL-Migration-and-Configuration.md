@@ -132,6 +132,6 @@ https://github.com/user-attachments/assets/0b944f96-4de3-45fb-aa7b-575f5b7ca1ca
 
 The following Wiki pages provide additional information related to the graphical interface:
 
-- **ESP32-2432S028R Display and Touchscreen Setup**
-- **LVGL Custom Fonts**
-- **ESP32 User Interface Development**
+- **[ESP32-2432S028R Display and Touchscreen Setup](https://github.com/RoboticsURJC/tfg-amartinez/wiki/ESP32%E2%80%902432S028R-Display-and-Touchscreen-Setup)**
+- **[LVGL Custom Fonts](https://github.com/RoboticsURJC/tfg-amartinez/wiki/LVGL-Custom-Fonts)**
+- **[ESP32 User Interface Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Board-Interface-Development)**
