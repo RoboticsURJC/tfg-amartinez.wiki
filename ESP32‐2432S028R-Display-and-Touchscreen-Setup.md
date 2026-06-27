@@ -1,5 +1,3 @@
-# ESP32-2432S028R Display and Touchscreen Setup
-
 This page explains how to configure the display and touchscreen of the **ESP32-2432S028R** development board.
 
 During the development of MyMeds, one of the first challenges was finding the correct hardware configuration for the display and touchscreen. Although documentation for this board exists, many ESP32-2432S028R boards are manufactured by different Chinese vendors, and the published pin assignments do not always match the actual hardware.
