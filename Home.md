@@ -11,7 +11,7 @@ In this wiki you will find the development of my Bachelor's Degree Final Project
    - [Electronic Design](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Electronic-Design)
 3. **Software Development**
    - [App Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/App-development)
-   - [Board Interface Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Board-Interface-Development)
+   - [ESP32 User Interface Development](https://github.com/RoboticsURJC/tfg-amartinez/wiki/Board-Interface-Development)
      - [ESP32-2432S028R Display and Touchscreen Setup](https://github.com/RoboticsURJC/tfg-amartinez/wiki/ESP32%E2%80%902432S028R-Display-and-Touchscreen-Setup)
      - [LVGL Migration and Configuration](https://github.com/RoboticsURJC/tfg-amartinez/wiki/LVGL-Migration-and-Configuration)
      - [LVGL Custom Fonts](https://github.com/RoboticsURJC/tfg-amartinez/wiki/LVGL-Custom-Fonts)
