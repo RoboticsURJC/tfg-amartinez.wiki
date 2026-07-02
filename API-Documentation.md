@@ -13,7 +13,7 @@ Each documentation includes the complete source code reference, file hierarchy, 
 
 Documentation generated from the firmware source code.
 
-➡️ **[Open documentation](https://rawcdn.githack.com/RoboticsURJC/tfg-amartinez/main/src/UI_ESP32/MyMeds/doxygen-doc/html/index.html)**
+➡️ **[Open documentation](https://rawcdn.githack.com/RoboticsURJC/tfg-amartinez/6384b620833e4afaa40a8c1caa4b9117afb29876/Doc/Doxygen/ESP/doxygen-doc/html/index.html)**
 
 Contents:
 
@@ -30,7 +30,7 @@ Contents:
 
 Documentation generated from the Android source code.
 
-➡️ **[Open documentation](https://rawcdn.githack.com/RoboticsURJC/tfg-amartinez/main/src/UI_App/MyMeds/doxygen-doc/html/index.html)**
+➡️ **[Open documentation](https://rawcdn.githack.com/RoboticsURJC/tfg-amartinez/6384b620833e4afaa40a8c1caa4b9117afb29876/Doc/Doxygen/App/doxygen-doc/html/index.html)**
 
 Contents:
 
